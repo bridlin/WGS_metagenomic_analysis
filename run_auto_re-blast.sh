@@ -20,7 +20,7 @@ output_dir=extracted_Candida_reads
 # output_dir=kraken2-results_$run\_5prime-trimmed
 # output_dir_E=$output_dir/$kraken2_E
 # output_dir_P=$output_dir/$kraken2_P
-output_dir_E=$output_dir/$Eupath
+output_dir_E=$output_dir/Eupath
 
 echo "run auto re-blast"
 echo "run= $run"
