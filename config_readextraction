@@ -2,4 +2,4 @@ taxo_id_list=("1535326")
 input_list=("2971d_S2_" "2971_S1_" "971Td_S3_" "2971T_S2_" "2978d_S3_" "2978_S3_" "2978Td_S4_" "2978T_S4_")
 read_directory=nonhuman_candida
 output_dir=candida_k2_report
-db=EuPathDB
+db=EuPathDB48
